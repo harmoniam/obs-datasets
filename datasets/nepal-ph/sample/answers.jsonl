@@ -1,0 +1,7 @@
+{"answer": 0.188, "id": "prevalence", "rule": "numeric", "tolerance": 0.001}
+{"answer": 3.236944841714662, "id": "crude_or", "rule": "numeric", "tolerance": 0.03}
+{"answer": 2.5528206417661368, "id": "crude_ci_lower", "rule": "numeric", "tolerance": 0.03}
+{"answer": 4.10440582345582, "id": "crude_ci_upper", "rule": "numeric", "tolerance": 0.03}
+{"answer": 2.6254977204076395, "id": "adjusted_or", "rule": "numeric", "tolerance": 0.03}
+{"answer": 2.017696432922246, "id": "adjusted_ci_lower", "rule": "numeric", "tolerance": 0.03}
+{"answer": 3.4163901801036434, "id": "adjusted_ci_upper", "rule": "numeric", "tolerance": 0.03}

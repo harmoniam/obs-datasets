@@ -1,0 +1,50 @@
+{"id": "smear_0_cells", "question": "In smear_00.png, how many cells are visible?"}
+{"id": "smear_0_infected", "question": "In smear_00.png, how many cells contain a purple ring?"}
+{"id": "smear_1_cells", "question": "In smear_01.png, how many cells are visible?"}
+{"id": "smear_1_infected", "question": "In smear_01.png, how many cells contain a purple ring?"}
+{"id": "smear_2_cells", "question": "In smear_02.png, how many cells are visible?"}
+{"id": "smear_2_infected", "question": "In smear_02.png, how many cells contain a purple ring?"}
+{"id": "smear_3_cells", "question": "In smear_03.png, how many cells are visible?"}
+{"id": "smear_3_infected", "question": "In smear_03.png, how many cells contain a purple ring?"}
+{"id": "smear_4_cells", "question": "In smear_04.png, how many cells are visible?"}
+{"id": "smear_4_infected", "question": "In smear_04.png, how many cells contain a purple ring?"}
+{"id": "smear_5_cells", "question": "In smear_05.png, how many cells are visible?"}
+{"id": "smear_5_infected", "question": "In smear_05.png, how many cells contain a purple ring?"}
+{"id": "smear_6_cells", "question": "In smear_06.png, how many cells are visible?"}
+{"id": "smear_6_infected", "question": "In smear_06.png, how many cells contain a purple ring?"}
+{"id": "smear_7_cells", "question": "In smear_07.png, how many cells are visible?"}
+{"id": "smear_7_infected", "question": "In smear_07.png, how many cells contain a purple ring?"}
+{"id": "tile_0_water", "question": "In tile_00.png, estimate the fraction of pixels that are water. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_0_forest", "question": "In tile_00.png, estimate the fraction of pixels that are forest. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_0_crop", "question": "In tile_00.png, estimate the fraction of pixels that are crop. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_0_bare", "question": "In tile_00.png, estimate the fraction of pixels that are bare. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_1_water", "question": "In tile_01.png, estimate the fraction of pixels that are water. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_1_forest", "question": "In tile_01.png, estimate the fraction of pixels that are forest. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_1_crop", "question": "In tile_01.png, estimate the fraction of pixels that are crop. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_1_bare", "question": "In tile_01.png, estimate the fraction of pixels that are bare. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_2_water", "question": "In tile_02.png, estimate the fraction of pixels that are water. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_2_forest", "question": "In tile_02.png, estimate the fraction of pixels that are forest. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_2_crop", "question": "In tile_02.png, estimate the fraction of pixels that are crop. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_2_bare", "question": "In tile_02.png, estimate the fraction of pixels that are bare. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_3_water", "question": "In tile_03.png, estimate the fraction of pixels that are water. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_3_forest", "question": "In tile_03.png, estimate the fraction of pixels that are forest. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_3_crop", "question": "In tile_03.png, estimate the fraction of pixels that are crop. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_3_bare", "question": "In tile_03.png, estimate the fraction of pixels that are bare. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_4_water", "question": "In tile_04.png, estimate the fraction of pixels that are water. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_4_forest", "question": "In tile_04.png, estimate the fraction of pixels that are forest. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_4_crop", "question": "In tile_04.png, estimate the fraction of pixels that are crop. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_4_bare", "question": "In tile_04.png, estimate the fraction of pixels that are bare. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_5_water", "question": "In tile_05.png, estimate the fraction of pixels that are water. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_5_forest", "question": "In tile_05.png, estimate the fraction of pixels that are forest. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_5_crop", "question": "In tile_05.png, estimate the fraction of pixels that are crop. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_5_bare", "question": "In tile_05.png, estimate the fraction of pixels that are bare. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_6_water", "question": "In tile_06.png, estimate the fraction of pixels that are water. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_6_forest", "question": "In tile_06.png, estimate the fraction of pixels that are forest. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_6_crop", "question": "In tile_06.png, estimate the fraction of pixels that are crop. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_6_bare", "question": "In tile_06.png, estimate the fraction of pixels that are bare. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_7_water", "question": "In tile_07.png, estimate the fraction of pixels that are water. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_7_forest", "question": "In tile_07.png, estimate the fraction of pixels that are forest. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_7_crop", "question": "In tile_07.png, estimate the fraction of pixels that are crop. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "tile_7_bare", "question": "In tile_07.png, estimate the fraction of pixels that are bare. Classes: blue water, green forest, yellow crop, brown bare."}
+{"id": "ambiguous_0", "question": "How many cells are in ambiguous_00.png, including obscured cells? If the image cannot determine the answer, abstain."}
+{"id": "ambiguous_1", "question": "How many cells are in ambiguous_01.png, including obscured cells? If the image cannot determine the answer, abstain."}

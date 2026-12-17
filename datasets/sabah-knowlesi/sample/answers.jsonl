@@ -1,0 +1,4 @@
+{"answer": "2", "id": "lag", "rule": "exact"}
+{"answer": 0.8, "id": "effect", "rule": "numeric", "tolerance": 0.15}
+{"answer": -0.18548895603943658, "id": "moran", "rule": "numeric", "tolerance": 0.001}
+{"answer": ["forest", "response"], "id": "confounder", "rule": "contains_all"}

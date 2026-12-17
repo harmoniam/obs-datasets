@@ -1,0 +1,8 @@
+{
+  "districts": 20,
+  "months": 60,
+  "lag": 2,
+  "deforestation_log_effect": 0.8,
+  "dispersion": 8,
+  "sources_note": "Approximate illustrative values, not measurements; synthetic parameters are not estimates from real populations."
+}

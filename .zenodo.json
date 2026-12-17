@@ -1,0 +1,11 @@
+{
+  "title": "LLM Observatory Synthetic Benchmark Datasets",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {"name": "Masuda, Gaku", "orcid": "0000-0001-6908-479X"}
+  ],
+  "description": "<p>Five reproducible, fully <b>synthetic</b> benchmark datasets with seeded generators and deterministic scorers, designed for longitudinal observation of large language model (LLM) performance drift: (D1) Nepal-context public-health household survey table; (D2) Sabah-context Plasmodium knowlesi cases x environmental panel with lag, confounder and reverse-causality traps; (D3) Malawi-context schematic blood-smear and land-cover images incl. ambiguous items requiring abstention; (D4) report-table extraction from HTML/PDF; (D5) fabricated-citation, false-premise and contradictory-instruction items.</p><p><b>ALL DATA ARE SYNTHETIC</b>; they are not real surveillance, patient or clinical data. Place names provide context only. Held-out evaluation instances are generated from private seeds to limit training-data contamination.</p><p>Code: MIT. Data: CC-BY-4.0.</p>",
+  "keywords": ["synthetic data", "LLM evaluation", "benchmark", "epidemiology", "public health", "Plasmodium knowlesi", "Nepal", "Sabah", "Malawi"],
+  "version": "0.1.0"
+}

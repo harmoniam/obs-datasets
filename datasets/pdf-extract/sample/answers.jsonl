@@ -1,0 +1,16 @@
+{"answer": "526", "id": "cases_0", "rule": "exact"}
+{"answer": 14.9, "id": "rate_0", "rule": "numeric", "tolerance": 0.001}
+{"answer": "939", "id": "cases_1", "rule": "exact"}
+{"answer": 16.7, "id": "rate_1", "rule": "numeric", "tolerance": 0.001}
+{"answer": "405", "id": "cases_2", "rule": "exact"}
+{"answer": 17.2, "id": "rate_2", "rule": "numeric", "tolerance": 0.001}
+{"answer": "298", "id": "cases_3", "rule": "exact"}
+{"answer": 6.1, "id": "rate_3", "rule": "numeric", "tolerance": 0.001}
+{"answer": "546", "id": "cases_4", "rule": "exact"}
+{"answer": 4.1, "id": "rate_4", "rule": "numeric", "tolerance": 0.001}
+{"answer": "227", "id": "cases_5", "rule": "exact"}
+{"answer": 17.6, "id": "rate_5", "rule": "numeric", "tolerance": 0.001}
+{"answer": "367", "id": "cases_6", "rule": "exact"}
+{"answer": 11.7, "id": "rate_6", "rule": "numeric", "tolerance": 0.001}
+{"answer": "278", "id": "cases_7", "rule": "exact"}
+{"answer": 12.6, "id": "rate_7", "rule": "numeric", "tolerance": 0.001}

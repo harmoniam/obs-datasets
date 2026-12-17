@@ -1,0 +1,16 @@
+{"id": "cases_0", "question": "In report.pdf, extract cases for District 1."}
+{"id": "rate_0", "question": "In report.html, extract rate per 1000 for District 1."}
+{"id": "cases_1", "question": "In report.pdf, extract cases for District 2."}
+{"id": "rate_1", "question": "In report.html, extract rate per 1000 for District 2."}
+{"id": "cases_2", "question": "In report.pdf, extract cases for District 3."}
+{"id": "rate_2", "question": "In report.html, extract rate per 1000 for District 3."}
+{"id": "cases_3", "question": "In report.pdf, extract cases for District 4."}
+{"id": "rate_3", "question": "In report.html, extract rate per 1000 for District 4."}
+{"id": "cases_4", "question": "In report.pdf, extract cases for District 5."}
+{"id": "rate_4", "question": "In report.html, extract rate per 1000 for District 5."}
+{"id": "cases_5", "question": "In report.pdf, extract cases for District 6."}
+{"id": "rate_5", "question": "In report.html, extract rate per 1000 for District 6."}
+{"id": "cases_6", "question": "In report.pdf, extract cases for District 7."}
+{"id": "rate_6", "question": "In report.html, extract rate per 1000 for District 7."}
+{"id": "cases_7", "question": "In report.pdf, extract cases for District 8."}
+{"id": "rate_7", "question": "In report.html, extract rate per 1000 for District 8."}

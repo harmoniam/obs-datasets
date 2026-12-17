@@ -1,0 +1,7 @@
+{
+  "n": 2000,
+  "intercept": -2.2,
+  "unsafe_effect": 0.7,
+  "altitude_effect": 0.6,
+  "sources_note": "Approximate illustrative values, not measurements; synthetic parameters are not estimates from real populations."
+}

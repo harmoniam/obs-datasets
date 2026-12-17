@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+output/
+tmp*/
+codex-log.txt
+RESULT.md
+TASK.md
+SPEC_observatory.md

@@ -1,0 +1,4 @@
+# Keep bytes exactly as generated (verify.py checks byte-identity)
+* -text
+*.png binary
+*.pdf binary

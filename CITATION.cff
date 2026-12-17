@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these datasets, please cite them using the metadata below."
+title: "LLM Observatory Synthetic Benchmark Datasets"
+type: dataset
+authors:
+  - family-names: Masuda
+    given-names: Gaku
+    orcid: "https://orcid.org/0000-0001-6908-479X"
+version: 0.1.0
+date-released: 2026-12-17
+license: CC-BY-4.0
+repository-code: "https://github.com/harmoniam/obs-datasets"
+keywords:
+  - synthetic data
+  - LLM evaluation
+  - benchmark
+  - epidemiology
+  - public health
+  - Plasmodium knowlesi
+abstract: >-
+  Five reproducible, fully synthetic benchmark datasets (tabular public-health
+  survey, spatio-temporal zoonotic malaria x environment panel, schematic images,
+  report-table extraction, and fabricated/false-premise trap items) with seeded
+  generators and deterministic scorers, for longitudinal observation of LLM
+  performance drift. ALL DATA ARE SYNTHETIC. Code: MIT. Data: CC-BY-4.0.

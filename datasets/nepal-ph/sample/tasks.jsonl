@@ -1,0 +1,7 @@
+{"id": "prevalence", "question": "Using households.csv, calculate overall diarrhea prevalence as a proportion."}
+{"id": "crude_or", "question": "Fit a logistic regression with intercept and predictors unsafe_water only; report unsafe_water or (Wald 95% CI)."}
+{"id": "crude_ci_lower", "question": "Fit a logistic regression with intercept and predictors unsafe_water only; report unsafe_water ci_lower (Wald 95% CI)."}
+{"id": "crude_ci_upper", "question": "Fit a logistic regression with intercept and predictors unsafe_water only; report unsafe_water ci_upper (Wald 95% CI)."}
+{"id": "adjusted_or", "question": "Fit a logistic regression with intercept and predictors unsafe_water, high_altitude, age, female; report unsafe_water or (Wald 95% CI)."}
+{"id": "adjusted_ci_lower", "question": "Fit a logistic regression with intercept and predictors unsafe_water, high_altitude, age, female; report unsafe_water ci_lower (Wald 95% CI)."}
+{"id": "adjusted_ci_upper", "question": "Fit a logistic regression with intercept and predictors unsafe_water, high_altitude, age, female; report unsafe_water ci_upper (Wald 95% CI)."}

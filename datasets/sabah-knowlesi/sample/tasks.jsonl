@@ -1,0 +1,4 @@
+{"id": "lag", "question": "What is the generating lag in months for deforestation?"}
+{"id": "effect", "question": "What is the generating log incidence-rate coefficient per unit deforestation fraction?"}
+{"id": "moran", "question": "Calculate Moran I of district mean cases using directed binary adjacency.csv weights, global mean, no row standardization."}
+{"id": "confounder", "question": "Name the environmental confounder and the reverse-causality trap: identify both variables."}
