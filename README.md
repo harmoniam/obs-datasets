@@ -1,5 +1,8 @@
 # LLM Observatory Synthetic Benchmark Datasets
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25318483.svg)](https://doi.org/10.5281/zenodo.25318483)
+
+
 > **ALL DATA ARE SYNTHETIC. These are not real surveillance, patient, or clinical data.**
 >
 > **全データは合成データです。実際の感染症監視・患者・臨床データではありません。**
